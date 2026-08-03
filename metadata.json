@@ -1,0 +1,6 @@
+{
+  "name": "MemeAI - Magic Meme Generator",
+  "description": "Multilingual AI-powered meme generator with Magic Caption image analysis (Spanish, English, Japanese), custom text overlays, trending meme templates, and Elegant Dark studio editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
